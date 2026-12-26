@@ -1,0 +1,113 @@
+<?xml version='1.0' encoding='utf-8'?>
+<report date_from="2026-10-06" date_to="2026-10-08">
+  <totals orders="252" revenue="175050.00" ad_spend="23790.00" drr_pct="13.59" revenue_change_pct="-10.07" />
+  <rules drr_warning_pct="15" drr_critical_pct="25" stock_days_warning="7" stock_days_critical="3" drop_warning_pct="30" drop_critical_pct="50" drop_min_avg_orders="5" growth_info_pct="30" overstock_days="90" />
+  <products>
+    <product sku="BOX-07" name="Набор контейнеров" status="critical" priority="1">
+      <metrics days="3" orders="77" revenue="50050.00" ad_spend="5350.00" drr_pct="10.69" avg_orders_per_day="25.67" avg_orders_previous="32.50" orders_last_day="12" orders_change_pct="-63.08" revenue_last_day="7800.00" ad_spend_last_day="1800.00" stock="357" days_of_stock="13.91" />
+      <signal type="orders_drop" severity="critical" impact_rub="13325" impact_label="потерянная выручка, ₽/день">
+        <fact>Заказов 12 против 32,5 в среднем (-63,1%)</fact>
+        <action>Проверьте цену, отзывы, позиции в поиске и рекламу</action>
+      </signal>
+    </product>
+    <product sku="CANDLE-06" name="Свеча ароматическая" status="critical" priority="2">
+      <metrics days="3" orders="36" revenue="16200.00" ad_spend="2100.00" drr_pct="12.96" avg_orders_per_day="12.00" avg_orders_previous="18.00" orders_last_day="0" orders_change_pct="-100.00" revenue_last_day="0.00" ad_spend_last_day="700.00" stock="0" days_of_stock="0.00" />
+      <signal type="out_of_stock" severity="critical" impact_rub="8100" impact_label="потерянная выручка, ₽/день">
+        <fact>Товар закончился</fact>
+        <action>Срочно оформите поставку</action>
+      </signal>
+      <signal type="ads_with_low_stock" severity="critical" impact_rub="700" impact_label="расход впустую, ₽/день">
+        <fact>Реклама идёт (700 ₽ за день), а товара нет</fact>
+        <action>Отключите рекламу до поступления товара</action>
+      </signal>
+    </product>
+    <product sku="MUG-12" name="Кружка керамическая" status="critical" priority="3">
+      <metrics days="3" orders="54" revenue="18360.00" ad_spend="4570.00" drr_pct="24.89" avg_orders_per_day="18.00" avg_orders_previous="18.50" orders_last_day="17" orders_change_pct="-8.11" revenue_last_day="5780.00" ad_spend_last_day="1600.00" stock="4" days_of_stock="0.22" />
+      <signal type="low_stock" severity="critical" impact_rub="6120" impact_label="выручка под угрозой, ₽/день">
+        <fact>Остаток 4 шт., хватит на 0,2 дн.</fact>
+        <action>Срочно отгрузите новую партию</action>
+      </signal>
+      <signal type="ads_with_low_stock" severity="critical" impact_rub="1600" impact_label="расход рекламы под риском, ₽/день">
+        <fact>Реклама идёт (1 600 ₽ за день), а товара мало</fact>
+        <action>Снизьте ставки, пока не приедет поставка</action>
+      </signal>
+      <signal type="high_drr" severity="warning" impact_rub="605" impact_label="перерасход рекламы сверх 15%, ₽/день">
+        <fact>ДРР 24,9% при норме до 15%</fact>
+        <action>Снизьте ставки и отключите неэффективные кампании</action>
+      </signal>
+    </product>
+    <product sku="PAN-05" name="Сковорода 26 см" status="critical" priority="4">
+      <metrics days="3" orders="33" revenue="59400.00" ad_spend="16900.00" drr_pct="28.45" avg_orders_per_day="11.00" avg_orders_previous="11.50" orders_last_day="10" orders_change_pct="-13.04" revenue_last_day="18000.00" ad_spend_last_day="6100.00" stock="239" days_of_stock="21.73" />
+      <signal type="high_drr" severity="critical" impact_rub="2663" impact_label="перерасход рекламы сверх 15%, ₽/день">
+        <fact>ДРР 28,5% при норме до 15%</fact>
+        <action>Снизьте ставки и отключите неэффективные кампании</action>
+      </signal>
+    </product>
+    <product sku="KNIFE-04" name="Набор ножей" status="critical" priority="5">
+      <metrics days="3" orders="7" revenue="16800.00" ad_spend="4200.00" drr_pct="25.00" avg_orders_per_day="2.33" avg_orders_previous="3.50" orders_last_day="0" orders_change_pct="-100.00" revenue_last_day="0.00" ad_spend_last_day="1500.00" stock="82" days_of_stock="35.14" />
+      <signal type="ads_no_orders" severity="critical" impact_rub="1500" impact_label="расход впустую, ₽/день">
+        <fact>Потрачено 1 500 ₽ на рекламу, заказов нет</fact>
+        <action>Проверьте цену и карточку, приостановите кампанию</action>
+      </signal>
+      <signal type="high_drr" severity="warning" impact_rub="560" impact_label="перерасход рекламы сверх 15%, ₽/день">
+        <fact>ДРР 25,0% при норме до 15%</fact>
+        <action>Снизьте ставки и отключите неэффективные кампании</action>
+      </signal>
+    </product>
+    <product sku="LAMP-01" name="Настольная лампа" status="warning" priority="6">
+      <metrics days="3" orders="125" revenue="93750.00" ad_spend="8700.00" drr_pct="9.28" avg_orders_per_day="41.67" avg_orders_previous="41.00" orders_last_day="43" orders_change_pct="4.88" revenue_last_day="32250.00" ad_spend_last_day="3000.00" stock="227" days_of_stock="5.28" />
+      <signal type="low_stock" severity="warning" impact_rub="31250" impact_label="выручка под угрозой, ₽/день">
+        <fact>Остаток 227 шт., хватит на 5,2 дн.</fact>
+        <action>Запланируйте поставку на этой неделе</action>
+      </signal>
+      <signal type="ads_with_low_stock" severity="warning" impact_rub="3000" impact_label="расход рекламы под риском, ₽/день">
+        <fact>Реклама идёт (3 000 ₽ за день), а товара мало</fact>
+        <action>Снизьте ставки, пока не приедет поставка</action>
+      </signal>
+    </product>
+    <product sku="RUG-09" name="Коврик для ванной" status="warning" priority="7">
+      <metrics days="3" orders="60" revenue="53400.00" ad_spend="2950.00" drr_pct="5.52" avg_orders_per_day="20.00" avg_orders_previous="15.50" orders_last_day="29" orders_change_pct="87.10" revenue_last_day="25810.00" ad_spend_last_day="1100.00" stock="164" days_of_stock="5.66" />
+      <signal type="low_stock" severity="warning" impact_rub="17800" impact_label="выручка под угрозой, ₽/день">
+        <fact>Остаток 164 шт., хватит на 5,6 дн.</fact>
+        <action>Запланируйте поставку на этой неделе</action>
+      </signal>
+      <signal type="ads_with_low_stock" severity="warning" impact_rub="1100" impact_label="расход рекламы под риском, ₽/день">
+        <fact>Реклама идёт (1 100 ₽ за день), а товара мало</fact>
+        <action>Снизьте ставки, пока не приедет поставка</action>
+      </signal>
+      <signal type="orders_growth" severity="info" impact_rub="0" impact_label="потерь нет">
+        <fact>Заказов 29 против 15,5 в среднем (+87,0%)</fact>
+        <action>Проверьте, хватит ли запаса на такой спрос</action>
+      </signal>
+    </product>
+    <product sku="SOAP-14" name="Дозатор для мыла" status="warning" priority="8">
+      <metrics days="3" orders="67" revenue="32160.00" ad_spend="2750.00" drr_pct="8.55" avg_orders_per_day="22.33" avg_orders_previous="25.50" orders_last_day="16" orders_change_pct="-37.25" revenue_last_day="7680.00" ad_spend_last_day="950.00" stock="259" days_of_stock="11.60" />
+      <signal type="orders_drop" severity="warning" impact_rub="4560" impact_label="потерянная выручка, ₽/день">
+        <fact>Заказов 16 против 25,5 в среднем (-37,3%)</fact>
+        <action>Проверьте цену, отзывы, позиции в поиске и рекламу</action>
+      </signal>
+    </product>
+    <product sku="HANGER-11" name="Вешалки, комплект" status="info" priority="9">
+      <metrics days="3" orders="14" revenue="5460.00" ad_spend="0.00" drr_pct="0.00" avg_orders_per_day="4.67" avg_orders_previous="4.50" orders_last_day="5" orders_change_pct="11.11" revenue_last_day="1950.00" ad_spend_last_day="0.00" stock="891" days_of_stock="178.20" />
+      <signal type="overstock" severity="info" impact_rub="0" impact_label="потерь нет">
+        <fact>Запаса хватит на 179 дн.</fact>
+        <action>Не дозаказывайте, подумайте об акции</action>
+      </signal>
+    </product>
+    <product sku="BLANKET-13" name="Плед флисовый" status="ok" priority="10">
+      <metrics days="3" orders="25" revenue="37500.00" ad_spend="3350.00" drr_pct="8.93" avg_orders_per_day="8.33" avg_orders_previous="8.50" orders_last_day="8" orders_change_pct="-5.88" revenue_last_day="12000.00" ad_spend_last_day="1150.00" stock="133" days_of_stock="15.96" />
+    </product>
+    <product sku="KETTLE-10" name="Чайник электрический" status="ok" priority="11">
+      <metrics days="3" orders="28" revenue="58800.00" ad_spend="8350.00" drr_pct="14.20" avg_orders_per_day="9.33" avg_orders_previous="9.00" orders_last_day="10" orders_change_pct="11.11" revenue_last_day="21000.00" ad_spend_last_day="2900.00" stock="101" days_of_stock="10.10" />
+    </product>
+    <product sku="ORG-08" name="Органайзер для кухни" status="ok" priority="12">
+      <metrics days="3" orders="63" revenue="32760.00" ad_spend="2470.00" drr_pct="7.54" avg_orders_per_day="21.00" avg_orders_previous="21.00" orders_last_day="21" orders_change_pct="0.00" revenue_last_day="10920.00" ad_spend_last_day="820.00" stock="437" days_of_stock="20.81" />
+    </product>
+    <product sku="PILLOW-02" name="Подушка ортопедическая" status="ok" priority="13">
+      <metrics days="3" orders="46" revenue="55200.00" ad_spend="4550.00" drr_pct="8.24" avg_orders_per_day="15.33" avg_orders_previous="15.50" orders_last_day="15" orders_change_pct="-3.23" revenue_last_day="18000.00" ad_spend_last_day="1550.00" stock="159" days_of_stock="10.37" />
+    </product>
+    <product sku="TOWEL-03" name="Полотенце банное" status="ok" priority="14">
+      <metrics days="3" orders="193" revenue="40530.00" ad_spend="1800.00" drr_pct="4.44" avg_orders_per_day="64.33" avg_orders_previous="63.50" orders_last_day="66" orders_change_pct="3.94" revenue_last_day="13860.00" ad_spend_last_day="620.00" stock="1072" days_of_stock="16.24" />
+    </product>
+  </products>
+</report>
